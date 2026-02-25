@@ -1,0 +1,27 @@
+[
+  {
+    "trainer_id": "trainer_route01_ana",
+    "name": "Ana",
+    "archetype": "rookie",
+    "party": [
+      {
+        "eclimon_id": "eclimon_010_buzzlet",
+        "level": 4,
+        "moves": [
+          "tackle"
+        ]
+      },
+      {
+        "eclimon_id": "eclimon_024_sparko",
+        "level": 5,
+        "moves": [
+          "static_pop"
+        ]
+      }
+    ],
+    "ai_profile": "basic",
+    "rewards": {
+      "currency": 120
+    }
+  }
+]

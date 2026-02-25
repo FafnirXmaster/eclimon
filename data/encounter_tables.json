@@ -1,0 +1,23 @@
+[
+  {
+    "encounter_table_id": "enc_town01_grass",
+    "base_rate": 0.1,
+    "slots": [
+      {"weight": 40, "eclimon_id": "eclimon_010_buzzlet", "min_level": 2, "max_level": 4},
+      {"weight": 35, "eclimon_id": "eclimon_013_pebblit", "min_level": 2, "max_level": 4},
+      {"weight": 25, "eclimon_id": "eclimon_016_hootlet", "min_level": 3, "max_level": 5}
+    ],
+    "conditions": {"time": "any"}
+  },
+  {
+    "encounter_table_id": "enc_route01_day",
+    "base_rate": 0.12,
+    "slots": [
+      {"weight": 35, "eclimon_id": "eclimon_022_petalyn", "min_level": 2, "max_level": 5},
+      {"weight": 30, "eclimon_id": "eclimon_024_sparko", "min_level": 2, "max_level": 4},
+      {"weight": 20, "eclimon_id": "eclimon_018_flarimp", "min_level": 3, "max_level": 5},
+      {"weight": 15, "eclimon_id": "eclimon_020_shellby", "min_level": 3, "max_level": 5}
+    ],
+    "conditions": {"time": "day"}
+  }
+]
