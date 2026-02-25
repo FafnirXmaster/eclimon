@@ -1,0 +1,18 @@
+[
+  {
+    "map_id": "map_town01",
+    "scene_path": "res://scenes/overworld/maps/MapTown01.tscn",
+    "bgm_id": "bgm_town_01",
+    "encounter_table_id": "enc_town01_grass",
+    "spawn_points": [{"spawn_id": "start", "x": 5, "y": 5}],
+    "connections": [{"to_map_id": "map_route01", "via": "north_exit"}]
+  },
+  {
+    "map_id": "map_route01",
+    "scene_path": "res://scenes/overworld/maps/MapRoute01.tscn",
+    "bgm_id": "bgm_route_01",
+    "encounter_table_id": "enc_route01_day",
+    "spawn_points": [{"spawn_id": "south_gate", "x": 10, "y": 24}],
+    "connections": [{"to_map_id": "map_town01", "via": "south_exit"}]
+  }
+]

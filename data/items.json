@@ -1,0 +1,5 @@
+[
+  {"item_id": "item_basic_capsule", "name_key": "item.item_basic_capsule.name", "item_type": "capture", "price": 200, "use_context": "battle", "effect": {"effect_id": "capture", "ball_bonus": 1.0}, "stack_limit": 99},
+  {"item_id": "item_small_potion", "name_key": "item.item_small_potion.name", "item_type": "consumable", "price": 300, "use_context": "both", "effect": {"effect_id": "heal_hp", "amount": 20}, "stack_limit": 99},
+  {"item_id": "item_antidote", "name_key": "item.item_antidote.name", "item_type": "consumable", "price": 100, "use_context": "both", "effect": {"effect_id": "clear_status", "status": "poison"}, "stack_limit": 99}
+]

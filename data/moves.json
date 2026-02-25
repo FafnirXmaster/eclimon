@@ -1,0 +1,3368 @@
+[
+  {
+    "move_id": "tackle",
+    "name": "Tackle",
+    "type": "neutral",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 35,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "quick_jab",
+    "name": "Quick Jab",
+    "type": "neutral",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 1,
+    "flags": []
+  },
+  {
+    "move_id": "heavy_slam",
+    "name": "Heavy Slam",
+    "type": "neutral",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "power_strike",
+    "name": "Power Strike",
+    "type": "neutral",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "focus_charge",
+    "name": "Focus Charge",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "guard_up",
+    "name": "Guard Up",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "aim_true",
+    "name": "Aim True",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 25,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "feint",
+    "name": "Feint",
+    "type": "neutral",
+    "category": "physical",
+    "power": 30,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 2,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "stagger_shout",
+    "name": "Stagger Shout",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff",
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "chip_shot",
+    "name": "Chip Shot",
+    "type": "neutral",
+    "category": "special",
+    "power": 35,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "spiral_cut",
+    "name": "Spiral Cut",
+    "type": "neutral",
+    "category": "physical",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "double_hit",
+    "name": "Double Hit",
+    "type": "neutral",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "multi_hit"
+    ]
+  },
+  {
+    "move_id": "triple_hit",
+    "name": "Triple Hit",
+    "type": "neutral",
+    "category": "physical",
+    "power": 20,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "multi_hit"
+    ]
+  },
+  {
+    "move_id": "reckless_rush",
+    "name": "Reckless Rush",
+    "type": "neutral",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "brace",
+    "name": "Brace",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 25,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "taunt",
+    "name": "Taunt",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "rupture",
+    "name": "Rupture",
+    "type": "neutral",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "last_stand",
+    "name": "Last Stand",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff",
+      "heal"
+    ]
+  },
+  {
+    "move_id": "healing_breath",
+    "name": "Healing Breath",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "status_cleanse",
+    "name": "Status Cleanse",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "pressure_point",
+    "name": "Pressure Point",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "echo_pulse",
+    "name": "Echo Pulse",
+    "type": "neutral",
+    "category": "special",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "iron_will",
+    "name": "Iron Will",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "counter_stance",
+    "name": "Counter Stance",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "piercing_glare",
+    "name": "Piercing Glare",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "momentum_shift",
+    "name": "Momentum Shift",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "overclock",
+    "name": "Overclock",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff",
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "sunder",
+    "name": "Sunder",
+    "type": "neutral",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "pin_down",
+    "name": "Pin Down",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "rally_call",
+    "name": "Rally Call",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "steady_heart",
+    "name": "Steady Heart",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "finale_burst",
+    "name": "Finale Burst",
+    "type": "neutral",
+    "category": "special",
+    "power": 110,
+    "accuracy": 85,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "verdant_slap",
+    "name": "Verdant Slap",
+    "type": "verdant",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "leaf_nip",
+    "name": "Leaf Nip",
+    "type": "verdant",
+    "category": "physical",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "vine_whip",
+    "name": "Vine Whip",
+    "type": "verdant",
+    "category": "physical",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "bloom_burst",
+    "name": "Bloom Burst",
+    "type": "verdant",
+    "category": "special",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "spore_puff",
+    "name": "Spore Puff",
+    "type": "verdant",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "photosurge",
+    "name": "Photosurge",
+    "type": "verdant",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "heal",
+      "buff"
+    ]
+  },
+  {
+    "move_id": "root_grasp",
+    "name": "Root Grasp",
+    "type": "verdant",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "thorn_dart",
+    "name": "Thorn Dart",
+    "type": "verdant",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 1,
+    "flags": []
+  },
+  {
+    "move_id": "sap_drain",
+    "name": "Sap Drain",
+    "type": "verdant",
+    "category": "special",
+    "power": 55,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "canopy_guard",
+    "name": "Canopy Guard",
+    "type": "verdant",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "pollen_haze",
+    "name": "Pollen Haze",
+    "type": "verdant",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff",
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "ancient_grove",
+    "name": "Ancient Grove",
+    "type": "verdant",
+    "category": "special",
+    "power": 95,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "thicket_crush",
+    "name": "Thicket Crush",
+    "type": "verdant",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 95,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "ember",
+    "name": "Ember",
+    "type": "pyro",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": [
+      "burn_chance"
+    ]
+  },
+  {
+    "move_id": "cinder_jab",
+    "name": "Cinder Jab",
+    "type": "pyro",
+    "category": "physical",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": [
+      "burn_chance"
+    ]
+  },
+  {
+    "move_id": "flame_burst",
+    "name": "Flame Burst",
+    "type": "pyro",
+    "category": "special",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "scorch_line",
+    "name": "Scorch Line",
+    "type": "pyro",
+    "category": "special",
+    "power": 60,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "burn_chance"
+    ]
+  },
+  {
+    "move_id": "fire_fang",
+    "name": "Fire Fang",
+    "type": "pyro",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "flinch_chance",
+      "burn_chance"
+    ]
+  },
+  {
+    "move_id": "heat_up",
+    "name": "Heat Up",
+    "type": "pyro",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "smoke_screen",
+    "name": "Smoke Screen",
+    "type": "pyro",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "char_coat",
+    "name": "Char Coat",
+    "type": "pyro",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "inferno_arc",
+    "name": "Inferno Arc",
+    "type": "pyro",
+    "category": "special",
+    "power": 95,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "burn_chance"
+    ]
+  },
+  {
+    "move_id": "magma_uppercut",
+    "name": "Magma Uppercut",
+    "type": "pyro",
+    "category": "physical",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "flare_step",
+    "name": "Flare Step",
+    "type": "pyro",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 1,
+    "flags": []
+  },
+  {
+    "move_id": "phoenix_surge",
+    "name": "Phoenix Surge",
+    "type": "pyro",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "heal",
+      "buff"
+    ]
+  },
+  {
+    "move_id": "solar_pyroclasm",
+    "name": "Solar Pyroclasm",
+    "type": "pyro",
+    "category": "special",
+    "power": 120,
+    "accuracy": 85,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil",
+      "burn_chance"
+    ]
+  },
+  {
+    "move_id": "water_splash",
+    "name": "Water Splash",
+    "type": "aqua",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "riptide_slash",
+    "name": "Riptide Slash",
+    "type": "aqua",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "aqua_wave",
+    "name": "Aqua Wave",
+    "type": "aqua",
+    "category": "special",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "bubble_net",
+    "name": "Bubble Net",
+    "type": "aqua",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "soak",
+    "name": "Soak",
+    "type": "aqua",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "tidal_guard",
+    "name": "Tidal Guard",
+    "type": "aqua",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "healing_current",
+    "name": "Healing Current",
+    "type": "aqua",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "harbor_blessing",
+    "name": "Harbor Blessing",
+    "type": "aqua",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "heal",
+      "buff"
+    ]
+  },
+  {
+    "move_id": "geyser_spike",
+    "name": "Geyser Spike",
+    "type": "aqua",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "depth_crush",
+    "name": "Depth Crush",
+    "type": "aqua",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 95,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "mist_veil",
+    "name": "Mist Veil",
+    "type": "aqua",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "storm_swell",
+    "name": "Storm Swell",
+    "type": "aqua",
+    "category": "special",
+    "power": 100,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "oceanic_cataclysm",
+    "name": "Oceanic Cataclysm",
+    "type": "aqua",
+    "category": "special",
+    "power": 120,
+    "accuracy": 85,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "spark",
+    "name": "Spark",
+    "type": "volt",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "paralyze_chance"
+    ]
+  },
+  {
+    "move_id": "static_pop",
+    "name": "Static Pop",
+    "type": "volt",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": [
+      "paralyze_chance"
+    ]
+  },
+  {
+    "move_id": "thunder_jolt",
+    "name": "Thunder Jolt",
+    "type": "volt",
+    "category": "special",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "arc_strike",
+    "name": "Arc Strike",
+    "type": "volt",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "paralyze_chance"
+    ]
+  },
+  {
+    "move_id": "voltage_rush",
+    "name": "Voltage Rush",
+    "type": "volt",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 1,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "charge_up",
+    "name": "Charge Up",
+    "type": "volt",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "short_circuit",
+    "name": "Short Circuit",
+    "type": "volt",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "ion_shield",
+    "name": "Ion Shield",
+    "type": "volt",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "thunderclap",
+    "name": "Thunderclap",
+    "type": "volt",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "chain_lightning",
+    "name": "Chain Lightning",
+    "type": "volt",
+    "category": "special",
+    "power": 95,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "paralyze_chance"
+    ]
+  },
+  {
+    "move_id": "zap_step",
+    "name": "Zap Step",
+    "type": "volt",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 2,
+    "flags": []
+  },
+  {
+    "move_id": "overvoltage",
+    "name": "Overvoltage",
+    "type": "volt",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff",
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "storm_core",
+    "name": "Storm Core",
+    "type": "volt",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil",
+      "paralyze_chance"
+    ]
+  },
+  {
+    "move_id": "snow_poke",
+    "name": "Snow Poke",
+    "type": "frost",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "ice_shard",
+    "name": "Ice Shard",
+    "type": "frost",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 1,
+    "flags": []
+  },
+  {
+    "move_id": "frost_bolt",
+    "name": "Frost Bolt",
+    "type": "frost",
+    "category": "special",
+    "power": 55,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "freeze_chance"
+    ]
+  },
+  {
+    "move_id": "glacier_bite",
+    "name": "Glacier Bite",
+    "type": "frost",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "freeze_chance"
+    ]
+  },
+  {
+    "move_id": "cold_snap",
+    "name": "Cold Snap",
+    "type": "frost",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "hail_guard",
+    "name": "Hail Guard",
+    "type": "frost",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "crystal_skin",
+    "name": "Crystal Skin",
+    "type": "frost",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "whiteout",
+    "name": "Whiteout",
+    "type": "frost",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "ice_lance",
+    "name": "Ice Lance",
+    "type": "frost",
+    "category": "special",
+    "power": 85,
+    "accuracy": 95,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "permafrost",
+    "name": "Permafrost",
+    "type": "frost",
+    "category": "special",
+    "power": 95,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "freeze_chance"
+    ]
+  },
+  {
+    "move_id": "sleet_step",
+    "name": "Sleet Step",
+    "type": "frost",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "mirror_ice",
+    "name": "Mirror Ice",
+    "type": "frost",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "absolute_zero",
+    "name": "Absolute Zero",
+    "type": "frost",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil",
+      "freeze_chance"
+    ]
+  },
+  {
+    "move_id": "dust_tap",
+    "name": "Dust Tap",
+    "type": "terra",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "mud_slap",
+    "name": "Mud Slap",
+    "type": "terra",
+    "category": "special",
+    "power": 35,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "stone_knuckle",
+    "name": "Stone Knuckle",
+    "type": "terra",
+    "category": "physical",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "quake_pulse",
+    "name": "Quake Pulse",
+    "type": "terra",
+    "category": "special",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "sand_bind",
+    "name": "Sand Bind",
+    "type": "terra",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "earthen_guard",
+    "name": "Earthen Guard",
+    "type": "terra",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "tectonic_raise",
+    "name": "Tectonic Raise",
+    "type": "terra",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "boulder_drop",
+    "name": "Boulder Drop",
+    "type": "terra",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "fault_line",
+    "name": "Fault Line",
+    "type": "terra",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "sinkhole",
+    "name": "Sinkhole",
+    "type": "terra",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "terra_rush",
+    "name": "Terra Rush",
+    "type": "terra",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "granite_skin",
+    "name": "Granite Skin",
+    "type": "terra",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "continent_crack",
+    "name": "Continent Crack",
+    "type": "terra",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "gust",
+    "name": "Gust",
+    "type": "aero",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "wing_cut",
+    "name": "Wing Cut",
+    "type": "aero",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "draft_dart",
+    "name": "Draft Dart",
+    "type": "aero",
+    "category": "special",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 1,
+    "flags": []
+  },
+  {
+    "move_id": "sky_hook",
+    "name": "Sky Hook",
+    "type": "aero",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "tailwind",
+    "name": "Tailwind",
+    "type": "aero",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "cloud_screen",
+    "name": "Cloud Screen",
+    "type": "aero",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "updraft",
+    "name": "Updraft",
+    "type": "aero",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "cyclone_slice",
+    "name": "Cyclone Slice",
+    "type": "aero",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "wind_shear",
+    "name": "Wind Shear",
+    "type": "aero",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "tempest_roar",
+    "name": "Tempest Roar",
+    "type": "aero",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "feather_step",
+    "name": "Feather Step",
+    "type": "aero",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "stratos_dive",
+    "name": "Stratos Dive",
+    "type": "aero",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "hurricane_crown",
+    "name": "Hurricane Crown",
+    "type": "aero",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "toxin_sting",
+    "name": "Toxin Sting",
+    "type": "toxin",
+    "category": "physical",
+    "power": 35,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": [
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "acid_spit",
+    "name": "Acid Spit",
+    "type": "toxin",
+    "category": "special",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": [
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "venom_fang",
+    "name": "Venom Fang",
+    "type": "toxin",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "mire_burst",
+    "name": "Mire Burst",
+    "type": "toxin",
+    "category": "special",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "toxic_smoke",
+    "name": "Toxic Smoke",
+    "type": "toxin",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff",
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "corrode",
+    "name": "Corrode",
+    "type": "toxin",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "antidote_gland",
+    "name": "Antidote Gland",
+    "type": "toxin",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "noxious_coat",
+    "name": "Noxious Coat",
+    "type": "toxin",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "plague_bite",
+    "name": "Plague Bite",
+    "type": "toxin",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "septic_wave",
+    "name": "Septic Wave",
+    "type": "toxin",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "paralytic_ooze",
+    "name": "Paralytic Ooze",
+    "type": "toxin",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff",
+      "paralyze_chance"
+    ]
+  },
+  {
+    "move_id": "black_bile",
+    "name": "Black Bile",
+    "type": "toxin",
+    "category": "special",
+    "power": 95,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "apex_toxin",
+    "name": "Apex Toxin",
+    "type": "toxin",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil",
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "gleam",
+    "name": "Gleam",
+    "type": "lumina",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "radiant_jab",
+    "name": "Radiant Jab",
+    "type": "lumina",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "lumen_ray",
+    "name": "Lumen Ray",
+    "type": "lumina",
+    "category": "special",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "sunlace",
+    "name": "Sunlace",
+    "type": "lumina",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "blinding_flash",
+    "name": "Blinding Flash",
+    "type": "lumina",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "sanctuary",
+    "name": "Sanctuary",
+    "type": "lumina",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "heal",
+      "buff"
+    ]
+  },
+  {
+    "move_id": "halo_guard",
+    "name": "Halo Guard",
+    "type": "lumina",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "purify",
+    "name": "Purify",
+    "type": "lumina",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "prism_burst",
+    "name": "Prism Burst",
+    "type": "lumina",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "judgment_beam",
+    "name": "Judgment Beam",
+    "type": "lumina",
+    "category": "special",
+    "power": 100,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "dawn_step",
+    "name": "Dawn Step",
+    "type": "lumina",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 1,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "star_mantle",
+    "name": "Star Mantle",
+    "type": "lumina",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "solar_verdict",
+    "name": "Solar Verdict",
+    "type": "lumina",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil",
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "shadow_swipe",
+    "name": "Shadow Swipe",
+    "type": "umbra",
+    "category": "physical",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "night_bolt",
+    "name": "Night Bolt",
+    "type": "umbra",
+    "category": "special",
+    "power": 55,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "dread_bite",
+    "name": "Dread Bite",
+    "type": "umbra",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "gloom_pulse",
+    "name": "Gloom Pulse",
+    "type": "umbra",
+    "category": "special",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "fear_mark",
+    "name": "Fear Mark",
+    "type": "umbra",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "dark_coil",
+    "name": "Dark Coil",
+    "type": "umbra",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "smother",
+    "name": "Smother",
+    "type": "umbra",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "void_step",
+    "name": "Void Step",
+    "type": "umbra",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 1,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "abyssal_claw",
+    "name": "Abyssal Claw",
+    "type": "umbra",
+    "category": "physical",
+    "power": 85,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "midnight_crescent",
+    "name": "Midnight Crescent",
+    "type": "umbra",
+    "category": "special",
+    "power": 95,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "soul_chill",
+    "name": "Soul Chill",
+    "type": "umbra",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "eclipse_shroud",
+    "name": "Eclipse Shroud",
+    "type": "umbra",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "black_singularity",
+    "name": "Black Singularity",
+    "type": "umbra",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "fae_sparkle",
+    "name": "Fae Sparkle",
+    "type": "fae",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "pixie_poke",
+    "name": "Pixie Poke",
+    "type": "fae",
+    "category": "physical",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "charm_curse",
+    "name": "Charm Curse",
+    "type": "fae",
+    "category": "status",
+    "power": 0,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "glitter_guard",
+    "name": "Glitter Guard",
+    "type": "fae",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "moon_kiss",
+    "name": "Moon Kiss",
+    "type": "fae",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "fae_dust",
+    "name": "Fae Dust",
+    "type": "fae",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff",
+      "sleep_chance"
+    ]
+  },
+  {
+    "move_id": "mirage_blossom",
+    "name": "Mirage Blossom",
+    "type": "fae",
+    "category": "special",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "prank_step",
+    "name": "Prank Step",
+    "type": "fae",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 1,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "starlit_lance",
+    "name": "Starlit Lance",
+    "type": "fae",
+    "category": "special",
+    "power": 85,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "heartstring",
+    "name": "Heartstring",
+    "type": "fae",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "enchant_blade",
+    "name": "Enchant Blade",
+    "type": "fae",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 95,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "aura_waltz",
+    "name": "Aura Waltz",
+    "type": "fae",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff",
+      "heal"
+    ]
+  },
+  {
+    "move_id": "mythic_refrain",
+    "name": "Mythic Refrain",
+    "type": "fae",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "draco_peck",
+    "name": "Draco Peck",
+    "type": "draco",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "wyrm_breath",
+    "name": "Wyrm Breath",
+    "type": "draco",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "scale_shred",
+    "name": "Scale Shred",
+    "type": "draco",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "drake_roar",
+    "name": "Drake Roar",
+    "type": "draco",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "dragon_focus",
+    "name": "Dragon Focus",
+    "type": "draco",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "skyfire",
+    "name": "Skyfire",
+    "type": "draco",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "burn_chance"
+    ]
+  },
+  {
+    "move_id": "tail_comet",
+    "name": "Tail Comet",
+    "type": "draco",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "draconic_aegis",
+    "name": "Draconic Aegis",
+    "type": "draco",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "ancient_flare",
+    "name": "Ancient Flare",
+    "type": "draco",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "wyrm_crush",
+    "name": "Wyrm Crush",
+    "type": "draco",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "dragon_surge",
+    "name": "Dragon Surge",
+    "type": "draco",
+    "category": "special",
+    "power": 100,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "sovereign_call",
+    "name": "Sovereign Call",
+    "type": "draco",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "celestial_draco",
+    "name": "Celestial Draco",
+    "type": "draco",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "metal_tap",
+    "name": "Metal Tap",
+    "type": "ferro",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "steel_shard",
+    "name": "Steel Shard",
+    "type": "ferro",
+    "category": "physical",
+    "power": 55,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "iron_barrage",
+    "name": "Iron Barrage",
+    "type": "ferro",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "multi_hit"
+    ]
+  },
+  {
+    "move_id": "gear_grind",
+    "name": "Gear Grind",
+    "type": "ferro",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "polish_plate",
+    "name": "Polish Plate",
+    "type": "ferro",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "fortify",
+    "name": "Fortify",
+    "type": "ferro",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "magnet_lock",
+    "name": "Magnet Lock",
+    "type": "ferro",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "riveted_guard",
+    "name": "Riveted Guard",
+    "type": "ferro",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "steel_spike",
+    "name": "Steel Spike",
+    "type": "ferro",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "chrome_cannon",
+    "name": "Chrome Cannon",
+    "type": "ferro",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "overhead_press",
+    "name": "Overhead Press",
+    "type": "ferro",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "reflective_shell",
+    "name": "Reflective Shell",
+    "type": "ferro",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "titan_hammer",
+    "name": "Titan Hammer",
+    "type": "ferro",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "straight_punch",
+    "name": "Straight Punch",
+    "type": "brawler",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "low_kick",
+    "name": "Low Kick",
+    "type": "brawler",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "roundhouse",
+    "name": "Roundhouse",
+    "type": "brawler",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "uppercut",
+    "name": "Uppercut",
+    "type": "brawler",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "guard_break",
+    "name": "Guard Break",
+    "type": "brawler",
+    "category": "physical",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "battle_cry",
+    "name": "Battle Cry",
+    "type": "brawler",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "iron_fist",
+    "name": "Iron Fist",
+    "type": "brawler",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "featherweight",
+    "name": "Featherweight",
+    "type": "brawler",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "counter_hit",
+    "name": "Counter Hit",
+    "type": "brawler",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": -1,
+    "flags": []
+  },
+  {
+    "move_id": "rapid_combo",
+    "name": "Rapid Combo",
+    "type": "brawler",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "multi_hit"
+    ]
+  },
+  {
+    "move_id": "precision_strike",
+    "name": "Precision Strike",
+    "type": "brawler",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 100,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "second_wind",
+    "name": "Second Wind",
+    "type": "brawler",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "heal",
+      "buff"
+    ]
+  },
+  {
+    "move_id": "champion_breaker",
+    "name": "Champion Breaker",
+    "type": "brawler",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "bite",
+    "name": "Bite",
+    "type": "beast",
+    "category": "physical",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "claw_swipe",
+    "name": "Claw Swipe",
+    "type": "beast",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "pounce",
+    "name": "Pounce",
+    "type": "beast",
+    "category": "physical",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 1,
+    "flags": []
+  },
+  {
+    "move_id": "howl",
+    "name": "Howl",
+    "type": "beast",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "predator_stare",
+    "name": "Predator Stare",
+    "type": "beast",
+    "category": "status",
+    "power": 0,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "maul",
+    "name": "Maul",
+    "type": "beast",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "pack_tactics",
+    "name": "Pack Tactics",
+    "type": "beast",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "feral_rush",
+    "name": "Feral Rush",
+    "type": "beast",
+    "category": "physical",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "savagery",
+    "name": "Savagery",
+    "type": "beast",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff",
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "gut_rend",
+    "name": "Gut Rend",
+    "type": "beast",
+    "category": "physical",
+    "power": 95,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "roar_down",
+    "name": "Roar Down",
+    "type": "beast",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "alpha_guard",
+    "name": "Alpha Guard",
+    "type": "beast",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "apex_rampage",
+    "name": "Apex Rampage",
+    "type": "beast",
+    "category": "physical",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil",
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "mind_ping",
+    "name": "Mind Ping",
+    "type": "mind",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "psy_cut",
+    "name": "Psy Cut",
+    "type": "mind",
+    "category": "special",
+    "power": 55,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "brainwave",
+    "name": "Brainwave",
+    "type": "mind",
+    "category": "special",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "focus_lens",
+    "name": "Focus Lens",
+    "type": "mind",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "psychic_bind",
+    "name": "Psychic Bind",
+    "type": "mind",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "neural_drain",
+    "name": "Neural Drain",
+    "type": "mind",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "panic_spike",
+    "name": "Panic Spike",
+    "type": "mind",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff",
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "clarity",
+    "name": "Clarity",
+    "type": "mind",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal",
+      "buff"
+    ]
+  },
+  {
+    "move_id": "telekinetic_slam",
+    "name": "Telekinetic Slam",
+    "type": "mind",
+    "category": "special",
+    "power": 85,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "synapse_break",
+    "name": "Synapse Break",
+    "type": "mind",
+    "category": "special",
+    "power": 95,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "future_sightline",
+    "name": "Future Sightline",
+    "type": "mind",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "mind_over_matter",
+    "name": "Mind Over Matter",
+    "type": "mind",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "cerebral_collapse",
+    "name": "Cerebral Collapse",
+    "type": "mind",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "spirit_tap",
+    "name": "Spirit Tap",
+    "type": "spirit",
+    "category": "special",
+    "power": 40,
+    "accuracy": 100,
+    "pp": 30,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "wisp_touch",
+    "name": "Wisp Touch",
+    "type": "spirit",
+    "category": "physical",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "haunt",
+    "name": "Haunt",
+    "type": "spirit",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "hex_bolt",
+    "name": "Hex Bolt",
+    "type": "spirit",
+    "category": "special",
+    "power": 65,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "phantom_grip",
+    "name": "Phantom Grip",
+    "type": "spirit",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "soul_drain",
+    "name": "Soul Drain",
+    "type": "spirit",
+    "category": "special",
+    "power": 60,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "heal"
+    ]
+  },
+  {
+    "move_id": "grave_chill",
+    "name": "Grave Chill",
+    "type": "spirit",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "spirit_guard",
+    "name": "Spirit Guard",
+    "type": "spirit",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "polter_slam",
+    "name": "Polter Slam",
+    "type": "spirit",
+    "category": "physical",
+    "power": 80,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "eerie_wail",
+    "name": "Eerie Wail",
+    "type": "spirit",
+    "category": "special",
+    "power": 85,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "flinch_chance"
+    ]
+  },
+  {
+    "move_id": "veilwalk",
+    "name": "Veilwalk",
+    "type": "spirit",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 1,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "reaper_mark",
+    "name": "Reaper Mark",
+    "type": "spirit",
+    "category": "status",
+    "power": 0,
+    "accuracy": 85,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "spectral_annihilation",
+    "name": "Spectral Annihilation",
+    "type": "spirit",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "bug_bite",
+    "name": "Bug Bite",
+    "type": "insecta",
+    "category": "physical",
+    "power": 45,
+    "accuracy": 100,
+    "pp": 25,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "needle_shot",
+    "name": "Needle Shot",
+    "type": "insecta",
+    "category": "physical",
+    "power": 50,
+    "accuracy": 95,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "swarm_dart",
+    "name": "Swarm Dart",
+    "type": "insecta",
+    "category": "special",
+    "power": 55,
+    "accuracy": 100,
+    "pp": 20,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "web_trap",
+    "name": "Web Trap",
+    "type": "insecta",
+    "category": "status",
+    "power": 0,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "chitin_guard",
+    "name": "Chitin Guard",
+    "type": "insecta",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "pincer_crush",
+    "name": "Pincer Crush",
+    "type": "insecta",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "buzz_blade",
+    "name": "Buzz Blade",
+    "type": "insecta",
+    "category": "special",
+    "power": 75,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "hive_mind",
+    "name": "Hive Mind",
+    "type": "insecta",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "skitter_step",
+    "name": "Skitter Step",
+    "type": "insecta",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 20,
+    "priority": 1,
+    "flags": [
+      "buff"
+    ]
+  },
+  {
+    "move_id": "molt",
+    "name": "Molt",
+    "type": "insecta",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 10,
+    "priority": 0,
+    "flags": [
+      "heal",
+      "buff"
+    ]
+  },
+  {
+    "move_id": "locust_storm",
+    "name": "Locust Storm",
+    "type": "insecta",
+    "category": "special",
+    "power": 90,
+    "accuracy": 90,
+    "pp": 10,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "sting_frenzy",
+    "name": "Sting Frenzy",
+    "type": "insecta",
+    "category": "physical",
+    "power": 25,
+    "accuracy": 90,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "multi_hit",
+      "poison_chance"
+    ]
+  },
+  {
+    "move_id": "apex_swarm",
+    "name": "Apex Swarm",
+    "type": "insecta",
+    "category": "special",
+    "power": 120,
+    "accuracy": 80,
+    "pp": 5,
+    "priority": 0,
+    "flags": [
+      "recoil"
+    ]
+  },
+  {
+    "move_id": "neutralize",
+    "name": "Neutralize",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "debuff"
+    ]
+  },
+  {
+    "move_id": "clean_cut",
+    "name": "Clean Cut",
+    "type": "neutral",
+    "category": "physical",
+    "power": 70,
+    "accuracy": 100,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "arcane_pulse",
+    "name": "Arcane Pulse",
+    "type": "neutral",
+    "category": "special",
+    "power": 80,
+    "accuracy": 95,
+    "pp": 15,
+    "priority": 0,
+    "flags": []
+  },
+  {
+    "move_id": "safe_guard",
+    "name": "Safe Guard",
+    "type": "neutral",
+    "category": "status",
+    "power": 0,
+    "accuracy": null,
+    "pp": 15,
+    "priority": 0,
+    "flags": [
+      "buff"
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+[gd_scene load_steps=4 format=3 uid="uid://maproute01"]
+
+[ext_resource type="Script" path="res://scripts/overworld/map_controller.gd" id="1_map_controller"]
+[ext_resource type="PackedScene" path="res://scenes/overworld/entities/Player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://scripts/overworld/encounter_area.gd" id="3_encounter_script"]
+
+[node name="MapRoute01" type="Node2D"]
+script = ExtResource("1_map_controller")
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(120, 100)
+
+[node name="EncounterArea" type="Area2D" parent="."]
+script = ExtResource("3_encounter_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="EncounterArea"]

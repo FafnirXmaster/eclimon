@@ -1,0 +1,5977 @@
+[
+  {
+    "eclimon_id": "eclimon_001_spriglow",
+    "name_key": "eclimon.eclimon_001_spriglow.name",
+    "dex_number": 1,
+    "types": [
+      "verdant"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_002_floraburst",
+        "method": "level",
+        "level": 16
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_001_spriglow_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_001_spriglow_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_001_spriglow_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_002_floraburst",
+    "name_key": "eclimon.eclimon_002_floraburst.name",
+    "dex_number": 2,
+    "types": [
+      "verdant"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_003_sylvaflare",
+        "method": "level",
+        "level": 36
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_002_floraburst_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_002_floraburst_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_002_floraburst_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_003_sylvaflare",
+    "name_key": "eclimon.eclimon_003_sylvaflare.name",
+    "dex_number": 3,
+    "types": [
+      "verdant",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_003_sylvaflare_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_003_sylvaflare_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_003_sylvaflare_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_004_pyroni",
+    "name_key": "eclimon.eclimon_004_pyroni.name",
+    "dex_number": 4,
+    "types": [
+      "pyro"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_005_volcaryn",
+        "method": "level",
+        "level": 16
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_004_pyroni_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_004_pyroni_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_004_pyroni_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_005_volcaryn",
+    "name_key": "eclimon.eclimon_005_volcaryn.name",
+    "dex_number": 5,
+    "types": [
+      "pyro"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_006_magmavex",
+        "method": "level",
+        "level": 36
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_005_volcaryn_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_005_volcaryn_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_005_volcaryn_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_006_magmavex",
+    "name_key": "eclimon.eclimon_006_magmavex.name",
+    "dex_number": 6,
+    "types": [
+      "pyro",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_006_magmavex_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_006_magmavex_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_006_magmavex_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_007_aquaffin",
+    "name_key": "eclimon.eclimon_007_aquaffin.name",
+    "dex_number": 7,
+    "types": [
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_008_marilume",
+        "method": "level",
+        "level": 16
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_007_aquaffin_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_007_aquaffin_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_007_aquaffin_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_008_marilume",
+    "name_key": "eclimon.eclimon_008_marilume.name",
+    "dex_number": 8,
+    "types": [
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_009_abyssorin",
+        "method": "level",
+        "level": 36
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_008_marilume_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_008_marilume_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_008_marilume_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_009_abyssorin",
+    "name_key": "eclimon.eclimon_009_abyssorin.name",
+    "dex_number": 9,
+    "types": [
+      "aqua",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_009_abyssorin_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_009_abyssorin_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_009_abyssorin_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_010_buzzlet",
+    "name_key": "eclimon.eclimon_010_buzzlet.name",
+    "dex_number": 10,
+    "types": [
+      "insecta"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_011_zappillar",
+        "method": "level",
+        "level": 12
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_010_buzzlet_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_010_buzzlet_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_010_buzzlet_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_011_zappillar",
+    "name_key": "eclimon.eclimon_011_zappillar.name",
+    "dex_number": 11,
+    "types": [
+      "insecta"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_012_voltrex",
+        "method": "level",
+        "level": 24
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_011_zappillar_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_011_zappillar_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_011_zappillar_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_012_voltrex",
+    "name_key": "eclimon.eclimon_012_voltrex.name",
+    "dex_number": 12,
+    "types": [
+      "insecta",
+      "volt"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_012_voltrex_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_012_voltrex_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_012_voltrex_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_013_pebblit",
+    "name_key": "eclimon.eclimon_013_pebblit.name",
+    "dex_number": 13,
+    "types": [
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_014_gravurn",
+        "method": "level",
+        "level": 18
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_013_pebblit_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_013_pebblit_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_013_pebblit_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_014_gravurn",
+    "name_key": "eclimon.eclimon_014_gravurn.name",
+    "dex_number": 14,
+    "types": [
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_015_terradon",
+        "method": "level",
+        "level": 38
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_014_gravurn_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_014_gravurn_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_014_gravurn_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_015_terradon",
+    "name_key": "eclimon.eclimon_015_terradon.name",
+    "dex_number": 15,
+    "types": [
+      "terra",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_015_terradon_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_015_terradon_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_015_terradon_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_016_hootlet",
+    "name_key": "eclimon.eclimon_016_hootlet.name",
+    "dex_number": 16,
+    "types": [
+      "aero"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_017_nocturnowl",
+        "method": "level",
+        "level": 20
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_016_hootlet_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_016_hootlet_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_016_hootlet_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_017_nocturnowl",
+    "name_key": "eclimon.eclimon_017_nocturnowl.name",
+    "dex_number": 17,
+    "types": [
+      "aero",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_017_nocturnowl_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_017_nocturnowl_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_017_nocturnowl_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_018_flarimp",
+    "name_key": "eclimon.eclimon_018_flarimp.name",
+    "dex_number": 18,
+    "types": [
+      "pyro"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_019_ignivar",
+        "method": "level",
+        "level": 22
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_018_flarimp_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_018_flarimp_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_018_flarimp_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_019_ignivar",
+    "name_key": "eclimon.eclimon_019_ignivar.name",
+    "dex_number": 19,
+    "types": [
+      "pyro",
+      "brawler"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_019_ignivar_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_019_ignivar_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_019_ignivar_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_020_shellby",
+    "name_key": "eclimon.eclimon_020_shellby.name",
+    "dex_number": 20,
+    "types": [
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_021_tiderock",
+        "method": "level",
+        "level": 25
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_020_shellby_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_020_shellby_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_020_shellby_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_021_tiderock",
+    "name_key": "eclimon.eclimon_021_tiderock.name",
+    "dex_number": 21,
+    "types": [
+      "aqua",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_021_tiderock_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_021_tiderock_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_021_tiderock_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_022_petalyn",
+    "name_key": "eclimon.eclimon_022_petalyn.name",
+    "dex_number": 22,
+    "types": [
+      "verdant"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_023_roselith",
+        "method": "level",
+        "level": 21
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_022_petalyn_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_022_petalyn_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_022_petalyn_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_023_roselith",
+    "name_key": "eclimon.eclimon_023_roselith.name",
+    "dex_number": 23,
+    "types": [
+      "verdant",
+      "fae"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_023_roselith_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_023_roselith_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_023_roselith_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_024_sparko",
+    "name_key": "eclimon.eclimon_024_sparko.name",
+    "dex_number": 24,
+    "types": [
+      "volt"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_025_voltiger",
+        "method": "level",
+        "level": 26
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_024_sparko_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_024_sparko_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_024_sparko_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_025_voltiger",
+    "name_key": "eclimon.eclimon_025_voltiger.name",
+    "dex_number": 25,
+    "types": [
+      "volt"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_025_voltiger_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_025_voltiger_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_025_voltiger_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_026_mistling",
+    "name_key": "eclimon.eclimon_026_mistling.name",
+    "dex_number": 26,
+    "types": [
+      "fae"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_027_lumairy",
+        "method": "level",
+        "level": 22
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_026_mistling_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_026_mistling_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_026_mistling_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_027_lumairy",
+    "name_key": "eclimon.eclimon_027_lumairy.name",
+    "dex_number": 27,
+    "types": [
+      "fae",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_027_lumairy_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_027_lumairy_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_027_lumairy_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_028_fangcub",
+    "name_key": "eclimon.eclimon_028_fangcub.name",
+    "dex_number": 28,
+    "types": [
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_029_ravager",
+        "method": "level",
+        "level": 30
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_028_fangcub_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_028_fangcub_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_028_fangcub_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_029_ravager",
+    "name_key": "eclimon.eclimon_029_ravager.name",
+    "dex_number": 29,
+    "types": [
+      "beast",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_029_ravager_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_029_ravager_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_029_ravager_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_030_glacikid",
+    "name_key": "eclimon.eclimon_030_glacikid.name",
+    "dex_number": 30,
+    "types": [
+      "frost"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_031_frosthorn",
+        "method": "level",
+        "level": 28
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_030_glacikid_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_030_glacikid_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_030_glacikid_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_031_frosthorn",
+    "name_key": "eclimon.eclimon_031_frosthorn.name",
+    "dex_number": 31,
+    "types": [
+      "frost",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_031_frosthorn_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_031_frosthorn_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_031_frosthorn_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_032_sludgie",
+    "name_key": "eclimon.eclimon_032_sludgie.name",
+    "dex_number": 32,
+    "types": [
+      "toxin"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_033_toximire",
+        "method": "level",
+        "level": 24
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_032_sludgie_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_032_sludgie_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_032_sludgie_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_033_toximire",
+    "name_key": "eclimon.eclimon_033_toximire.name",
+    "dex_number": 33,
+    "types": [
+      "toxin",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_033_toximire_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_033_toximire_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_033_toximire_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_034_cindling",
+    "name_key": "eclimon.eclimon_034_cindling.name",
+    "dex_number": 34,
+    "types": [
+      "pyro"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_035_blazefur",
+        "method": "level",
+        "level": 20
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_034_cindling_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_034_cindling_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_034_cindling_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_035_blazefur",
+    "name_key": "eclimon.eclimon_035_blazefur.name",
+    "dex_number": 35,
+    "types": [
+      "pyro",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_035_blazefur_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_035_blazefur_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_035_blazefur_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_036_droplet",
+    "name_key": "eclimon.eclimon_036_droplet.name",
+    "dex_number": 36,
+    "types": [
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_037_hydrake",
+        "method": "level",
+        "level": 34
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_036_droplet_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_036_droplet_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_036_droplet_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_037_hydrake",
+    "name_key": "eclimon.eclimon_037_hydrake.name",
+    "dex_number": 37,
+    "types": [
+      "aqua",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_037_hydrake_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_037_hydrake_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_037_hydrake_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_038_seedillo",
+    "name_key": "eclimon.eclimon_038_seedillo.name",
+    "dex_number": 38,
+    "types": [
+      "verdant"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_039_thornillo",
+        "method": "level",
+        "level": 18
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_038_seedillo_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_038_seedillo_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_038_seedillo_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_039_thornillo",
+    "name_key": "eclimon.eclimon_039_thornillo.name",
+    "dex_number": 39,
+    "types": [
+      "verdant",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_039_thornillo_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_039_thornillo_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_039_thornillo_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_040_zephyroo",
+    "name_key": "eclimon.eclimon_040_zephyroo.name",
+    "dex_number": 40,
+    "types": [
+      "aero"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_041_tempestra",
+        "method": "level",
+        "level": 32
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_040_zephyroo_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_040_zephyroo_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_040_zephyroo_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_041_tempestra",
+    "name_key": "eclimon.eclimon_041_tempestra.name",
+    "dex_number": 41,
+    "types": [
+      "aero",
+      "volt"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_041_tempestra_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_041_tempestra_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_041_tempestra_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_042_chomplant",
+    "name_key": "eclimon.eclimon_042_chomplant.name",
+    "dex_number": 42,
+    "types": [
+      "verdant",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_042_chomplant_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_042_chomplant_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_042_chomplant_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_043_lumenbug",
+    "name_key": "eclimon.eclimon_043_lumenbug.name",
+    "dex_number": 43,
+    "types": [
+      "insecta",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_043_lumenbug_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_043_lumenbug_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_043_lumenbug_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_044_crystice",
+    "name_key": "eclimon.eclimon_044_crystice.name",
+    "dex_number": 44,
+    "types": [
+      "frost",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_044_crystice_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_044_crystice_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_044_crystice_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_045_magmite",
+    "name_key": "eclimon.eclimon_045_magmite.name",
+    "dex_number": 45,
+    "types": [
+      "pyro",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_045_magmite_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_045_magmite_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_045_magmite_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_046_aquary",
+    "name_key": "eclimon.eclimon_046_aquary.name",
+    "dex_number": 46,
+    "types": [
+      "aqua",
+      "fae"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_046_aquary_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_046_aquary_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_046_aquary_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_047_voltimp",
+    "name_key": "eclimon.eclimon_047_voltimp.name",
+    "dex_number": 47,
+    "types": [
+      "volt",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_047_voltimp_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_047_voltimp_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_047_voltimp_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_048_petalisk",
+    "name_key": "eclimon.eclimon_048_petalisk.name",
+    "dex_number": 48,
+    "types": [
+      "verdant",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_048_petalisk_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_048_petalisk_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_048_petalisk_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_049_shadove",
+    "name_key": "eclimon.eclimon_049_shadove.name",
+    "dex_number": 49,
+    "types": [
+      "umbra",
+      "aero"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_049_shadove_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_049_shadove_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_049_shadove_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_050_territe",
+    "name_key": "eclimon.eclimon_050_territe.name",
+    "dex_number": 50,
+    "types": [
+      "terra",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_050_territe_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_050_territe_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_050_territe_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_051_flameling",
+    "name_key": "eclimon.eclimon_051_flameling.name",
+    "dex_number": 51,
+    "types": [
+      "pyro"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_052_inferlare",
+        "method": "level",
+        "level": 30
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_051_flameling_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_051_flameling_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_051_flameling_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_052_inferlare",
+    "name_key": "eclimon.eclimon_052_inferlare.name",
+    "dex_number": 52,
+    "types": [
+      "pyro",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_052_inferlare_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_052_inferlare_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_052_inferlare_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_053_aquava",
+    "name_key": "eclimon.eclimon_053_aquava.name",
+    "dex_number": 53,
+    "types": [
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_054_leviatide",
+        "method": "level",
+        "level": 36
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_053_aquava_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_053_aquava_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_053_aquava_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_054_leviatide",
+    "name_key": "eclimon.eclimon_054_leviatide.name",
+    "dex_number": 54,
+    "types": [
+      "aqua",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_054_leviatide_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_054_leviatide_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_054_leviatide_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_055_budbunny",
+    "name_key": "eclimon.eclimon_055_budbunny.name",
+    "dex_number": 55,
+    "types": [
+      "verdant"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_056_florabbit",
+        "method": "level",
+        "level": 22
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_055_budbunny_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_055_budbunny_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_055_budbunny_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_056_florabbit",
+    "name_key": "eclimon.eclimon_056_florabbit.name",
+    "dex_number": 56,
+    "types": [
+      "verdant",
+      "fae"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_056_florabbit_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_056_florabbit_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_056_florabbit_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_057_shockat",
+    "name_key": "eclimon.eclimon_057_shockat.name",
+    "dex_number": 57,
+    "types": [
+      "volt"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_058_thundra",
+        "method": "level",
+        "level": 28
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_057_shockat_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_057_shockat_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_057_shockat_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_058_thundra",
+    "name_key": "eclimon.eclimon_058_thundra.name",
+    "dex_number": 58,
+    "types": [
+      "volt",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_058_thundra_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_058_thundra_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_058_thundra_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_059_chillcub",
+    "name_key": "eclimon.eclimon_059_chillcub.name",
+    "dex_number": 59,
+    "types": [
+      "frost"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_060_glaciursa",
+        "method": "level",
+        "level": 30
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_059_chillcub_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_059_chillcub_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_059_chillcub_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_060_glaciursa",
+    "name_key": "eclimon.eclimon_060_glaciursa.name",
+    "dex_number": 60,
+    "types": [
+      "frost",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_060_glaciursa_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_060_glaciursa_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_060_glaciursa_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_061_venomip",
+    "name_key": "eclimon.eclimon_061_venomip.name",
+    "dex_number": 61,
+    "types": [
+      "toxin"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_062_noxipede",
+        "method": "level",
+        "level": 26
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_061_venomip_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_061_venomip_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_061_venomip_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_062_noxipede",
+    "name_key": "eclimon.eclimon_062_noxipede.name",
+    "dex_number": 62,
+    "types": [
+      "toxin",
+      "insecta"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_062_noxipede_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_062_noxipede_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_062_noxipede_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_063_dustimp",
+    "name_key": "eclimon.eclimon_063_dustimp.name",
+    "dex_number": 63,
+    "types": [
+      "terra",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_063_dustimp_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_063_dustimp_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_063_dustimp_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_064_aqualyte",
+    "name_key": "eclimon.eclimon_064_aqualyte.name",
+    "dex_number": 64,
+    "types": [
+      "aqua",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_064_aqualyte_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_064_aqualyte_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_064_aqualyte_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_065_pyrogeist",
+    "name_key": "eclimon.eclimon_065_pyrogeist.name",
+    "dex_number": 65,
+    "types": [
+      "pyro",
+      "spirit"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_065_pyrogeist_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_065_pyrogeist_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_065_pyrogeist_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_066_stormeye",
+    "name_key": "eclimon.eclimon_066_stormeye.name",
+    "dex_number": 66,
+    "types": [
+      "volt",
+      "aero"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_066_stormeye_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_066_stormeye_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_066_stormeye_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_067_mossaur",
+    "name_key": "eclimon.eclimon_067_mossaur.name",
+    "dex_number": 67,
+    "types": [
+      "verdant",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_067_mossaur_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_067_mossaur_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_067_mossaur_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_068_ironjaw",
+    "name_key": "eclimon.eclimon_068_ironjaw.name",
+    "dex_number": 68,
+    "types": [
+      "ferro",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_068_ironjaw_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_068_ironjaw_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_068_ironjaw_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_069_frostryx",
+    "name_key": "eclimon.eclimon_069_frostryx.name",
+    "dex_number": 69,
+    "types": [
+      "frost",
+      "aero"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_069_frostryx_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_069_frostryx_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_069_frostryx_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_070_venoflora",
+    "name_key": "eclimon.eclimon_070_venoflora.name",
+    "dex_number": 70,
+    "types": [
+      "toxin",
+      "verdant"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_070_venoflora_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_070_venoflora_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_070_venoflora_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_071_lumishade",
+    "name_key": "eclimon.eclimon_071_lumishade.name",
+    "dex_number": 71,
+    "types": [
+      "lumina",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_071_lumishade_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_071_lumishade_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_071_lumishade_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_072_cragoyle",
+    "name_key": "eclimon.eclimon_072_cragoyle.name",
+    "dex_number": 72,
+    "types": [
+      "terra",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_072_cragoyle_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_072_cragoyle_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_072_cragoyle_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_073_tidepup",
+    "name_key": "eclimon.eclimon_073_tidepup.name",
+    "dex_number": 73,
+    "types": [
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_074_maround",
+        "method": "level",
+        "level": 24
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_073_tidepup_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_073_tidepup_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_073_tidepup_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_074_maround",
+    "name_key": "eclimon.eclimon_074_maround.name",
+    "dex_number": 74,
+    "types": [
+      "aqua",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_074_maround_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_074_maround_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_074_maround_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_075_voltrabbit",
+    "name_key": "eclimon.eclimon_075_voltrabbit.name",
+    "dex_number": 75,
+    "types": [
+      "volt",
+      "fae"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_075_voltrabbit_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_075_voltrabbit_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_075_voltrabbit_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_076_emberoo",
+    "name_key": "eclimon.eclimon_076_emberoo.name",
+    "dex_number": 76,
+    "types": [
+      "pyro"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_077_kangablaze",
+        "method": "level",
+        "level": 34
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_076_emberoo_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_076_emberoo_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_076_emberoo_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_077_kangablaze",
+    "name_key": "eclimon.eclimon_077_kangablaze.name",
+    "dex_number": 77,
+    "types": [
+      "pyro",
+      "brawler"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_077_kangablaze_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_077_kangablaze_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_077_kangablaze_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_078_glimmerfin",
+    "name_key": "eclimon.eclimon_078_glimmerfin.name",
+    "dex_number": 78,
+    "types": [
+      "aqua",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_078_glimmerfin_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_078_glimmerfin_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_078_glimmerfin_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_079_thornaconda",
+    "name_key": "eclimon.eclimon_079_thornaconda.name",
+    "dex_number": 79,
+    "types": [
+      "verdant",
+      "toxin"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_079_thornaconda_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_079_thornaconda_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_079_thornaconda_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_080_staticlaw",
+    "name_key": "eclimon.eclimon_080_staticlaw.name",
+    "dex_number": 80,
+    "types": [
+      "volt",
+      "ferro"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_080_staticlaw_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_080_staticlaw_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_080_staticlaw_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_081_frostbyte",
+    "name_key": "eclimon.eclimon_081_frostbyte.name",
+    "dex_number": 81,
+    "types": [
+      "frost",
+      "volt"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_081_frostbyte_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_081_frostbyte_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_081_frostbyte_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_082_shroomishade",
+    "name_key": "eclimon.eclimon_082_shroomishade.name",
+    "dex_number": 82,
+    "types": [
+      "verdant",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_082_shroomishade_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_082_shroomishade_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_082_shroomishade_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_083_pyronyx",
+    "name_key": "eclimon.eclimon_083_pyronyx.name",
+    "dex_number": 83,
+    "types": [
+      "pyro",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_083_pyronyx_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_083_pyronyx_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_083_pyronyx_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_084_aquaphoon",
+    "name_key": "eclimon.eclimon_084_aquaphoon.name",
+    "dex_number": 84,
+    "types": [
+      "aqua",
+      "aero"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_084_aquaphoon_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_084_aquaphoon_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_084_aquaphoon_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_085_terrashock",
+    "name_key": "eclimon.eclimon_085_terrashock.name",
+    "dex_number": 85,
+    "types": [
+      "terra",
+      "volt"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_085_terrashock_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_085_terrashock_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_085_terrashock_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_086_lumipup",
+    "name_key": "eclimon.eclimon_086_lumipup.name",
+    "dex_number": 86,
+    "types": [
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_087_solhound",
+        "method": "level",
+        "level": 28
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_086_lumipup_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_086_lumipup_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_086_lumipup_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_087_solhound",
+    "name_key": "eclimon.eclimon_087_solhound.name",
+    "dex_number": 87,
+    "types": [
+      "lumina",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_087_solhound_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_087_solhound_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_087_solhound_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_088_nightmoth",
+    "name_key": "eclimon.eclimon_088_nightmoth.name",
+    "dex_number": 88,
+    "types": [
+      "insecta",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_088_nightmoth_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_088_nightmoth_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_088_nightmoth_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_089_petalgeist",
+    "name_key": "eclimon.eclimon_089_petalgeist.name",
+    "dex_number": 89,
+    "types": [
+      "verdant",
+      "spirit"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_089_petalgeist_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_089_petalgeist_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_089_petalgeist_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_090_cryostag",
+    "name_key": "eclimon.eclimon_090_cryostag.name",
+    "dex_number": 90,
+    "types": [
+      "frost",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_090_cryostag_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_090_cryostag_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_090_cryostag_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_091_volcanox",
+    "name_key": "eclimon.eclimon_091_volcanox.name",
+    "dex_number": 91,
+    "types": [
+      "pyro",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_091_volcanox_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_091_volcanox_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_091_volcanox_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_092_ripplex",
+    "name_key": "eclimon.eclimon_092_ripplex.name",
+    "dex_number": 92,
+    "types": [
+      "aqua",
+      "mind"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_092_ripplex_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_092_ripplex_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_092_ripplex_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_093_thornhorn",
+    "name_key": "eclimon.eclimon_093_thornhorn.name",
+    "dex_number": 93,
+    "types": [
+      "verdant",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_093_thornhorn_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_093_thornhorn_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_093_thornhorn_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_094_shockroach",
+    "name_key": "eclimon.eclimon_094_shockroach.name",
+    "dex_number": 94,
+    "types": [
+      "volt",
+      "insecta"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_094_shockroach_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_094_shockroach_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_094_shockroach_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_095_umbryon",
+    "name_key": "eclimon.eclimon_095_umbryon.name",
+    "dex_number": 95,
+    "types": [
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_096_abyssythe",
+        "method": "level",
+        "level": 40
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_095_umbryon_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_095_umbryon_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_095_umbryon_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_096_abyssythe",
+    "name_key": "eclimon.eclimon_096_abyssythe.name",
+    "dex_number": 96,
+    "types": [
+      "umbra",
+      "spirit"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_096_abyssythe_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_096_abyssythe_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_096_abyssythe_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_097_glowlisk",
+    "name_key": "eclimon.eclimon_097_glowlisk.name",
+    "dex_number": 97,
+    "types": [
+      "lumina",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_097_glowlisk_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_097_glowlisk_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_097_glowlisk_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_098_ferradon",
+    "name_key": "eclimon.eclimon_098_ferradon.name",
+    "dex_number": 98,
+    "types": [
+      "ferro",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_098_ferradon_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_098_ferradon_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_098_ferradon_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_099_zephyrel",
+    "name_key": "eclimon.eclimon_099_zephyrel.name",
+    "dex_number": 99,
+    "types": [
+      "aero",
+      "fae"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_099_zephyrel_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_099_zephyrel_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_099_zephyrel_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_100_magmunk",
+    "name_key": "eclimon.eclimon_100_magmunk.name",
+    "dex_number": 100,
+    "types": [
+      "pyro"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_101_infermonk",
+        "method": "level",
+        "level": 32
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_100_magmunk_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_100_magmunk_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_100_magmunk_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_101_infermonk",
+    "name_key": "eclimon.eclimon_101_infermonk.name",
+    "dex_number": 101,
+    "types": [
+      "pyro",
+      "brawler"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_101_infermonk_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_101_infermonk_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_101_infermonk_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_102_aquabbit",
+    "name_key": "eclimon.eclimon_102_aquabbit.name",
+    "dex_number": 102,
+    "types": [
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_103_hydhare",
+        "method": "level",
+        "level": 28
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_102_aquabbit_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_102_aquabbit_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_102_aquabbit_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_103_hydhare",
+    "name_key": "eclimon.eclimon_103_hydhare.name",
+    "dex_number": 103,
+    "types": [
+      "aqua",
+      "fae"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_103_hydhare_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_103_hydhare_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_103_hydhare_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_104_thornimp",
+    "name_key": "eclimon.eclimon_104_thornimp.name",
+    "dex_number": 104,
+    "types": [
+      "verdant",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_104_thornimp_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_104_thornimp_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_104_thornimp_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_105_voltwing",
+    "name_key": "eclimon.eclimon_105_voltwing.name",
+    "dex_number": 105,
+    "types": [
+      "volt",
+      "aero"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_105_voltwing_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_105_voltwing_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_105_voltwing_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_106_cryoling",
+    "name_key": "eclimon.eclimon_106_cryoling.name",
+    "dex_number": 106,
+    "types": [
+      "frost"
+    ],
+    "base_stats": {
+      "hp": 52,
+      "atk": 52,
+      "def": 52,
+      "spa": 52,
+      "spd": 52,
+      "spe": 52
+    },
+    "catch_rate": 120,
+    "exp_yield": 62,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [
+      {
+        "to": "eclimon_107_glacilord",
+        "method": "level",
+        "level": 38
+      }
+    ],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_106_cryoling_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_106_cryoling_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_106_cryoling_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_107_glacilord",
+    "name_key": "eclimon.eclimon_107_glacilord.name",
+    "dex_number": 107,
+    "types": [
+      "frost",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 70,
+      "atk": 70,
+      "def": 70,
+      "spa": 70,
+      "spd": 70,
+      "spe": 70
+    },
+    "catch_rate": 120,
+    "exp_yield": 142,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_107_glacilord_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_107_glacilord_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_107_glacilord_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_108_pyropod",
+    "name_key": "eclimon.eclimon_108_pyropod.name",
+    "dex_number": 108,
+    "types": [
+      "pyro",
+      "insecta"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_108_pyropod_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_108_pyropod_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_108_pyropod_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_109_toxifin",
+    "name_key": "eclimon.eclimon_109_toxifin.name",
+    "dex_number": 109,
+    "types": [
+      "toxin",
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_109_toxifin_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_109_toxifin_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_109_toxifin_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_110_lunalynx",
+    "name_key": "eclimon.eclimon_110_lunalynx.name",
+    "dex_number": 110,
+    "types": [
+      "umbra",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_110_lunalynx_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_110_lunalynx_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_110_lunalynx_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_111_solaraith",
+    "name_key": "eclimon.eclimon_111_solaraith.name",
+    "dex_number": 111,
+    "types": [
+      "lumina",
+      "spirit"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_111_solaraith_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_111_solaraith_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_111_solaraith_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_112_terrabull",
+    "name_key": "eclimon.eclimon_112_terrabull.name",
+    "dex_number": 112,
+    "types": [
+      "terra",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_112_terrabull_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_112_terrabull_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_112_terrabull_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_113_petalume",
+    "name_key": "eclimon.eclimon_113_petalume.name",
+    "dex_number": 113,
+    "types": [
+      "verdant",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_113_petalume_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_113_petalume_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_113_petalume_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_114_shockhound",
+    "name_key": "eclimon.eclimon_114_shockhound.name",
+    "dex_number": 114,
+    "types": [
+      "volt",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_114_shockhound_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_114_shockhound_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_114_shockhound_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_115_frostfang",
+    "name_key": "eclimon.eclimon_115_frostfang.name",
+    "dex_number": 115,
+    "types": [
+      "frost",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_115_frostfang_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_115_frostfang_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_115_frostfang_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_116_magflare",
+    "name_key": "eclimon.eclimon_116_magflare.name",
+    "dex_number": 116,
+    "types": [
+      "pyro",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_116_magflare_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_116_magflare_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_116_magflare_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_117_abyssfin",
+    "name_key": "eclimon.eclimon_117_abyssfin.name",
+    "dex_number": 117,
+    "types": [
+      "aqua",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_117_abyssfin_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_117_abyssfin_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_117_abyssfin_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_118_thornzilla",
+    "name_key": "eclimon.eclimon_118_thornzilla.name",
+    "dex_number": 118,
+    "types": [
+      "verdant",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_118_thornzilla_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_118_thornzilla_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_118_thornzilla_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_119_voltitan",
+    "name_key": "eclimon.eclimon_119_voltitan.name",
+    "dex_number": 119,
+    "types": [
+      "volt",
+      "ferro"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_119_voltitan_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_119_voltitan_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_119_voltitan_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_120_cryomoth",
+    "name_key": "eclimon.eclimon_120_cryomoth.name",
+    "dex_number": 120,
+    "types": [
+      "frost",
+      "insecta"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_120_cryomoth_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_120_cryomoth_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_120_cryomoth_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_121_duskraven",
+    "name_key": "eclimon.eclimon_121_duskraven.name",
+    "dex_number": 121,
+    "types": [
+      "umbra",
+      "aero"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_121_duskraven_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_121_duskraven_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_121_duskraven_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_122_lumititan",
+    "name_key": "eclimon.eclimon_122_lumititan.name",
+    "dex_number": 122,
+    "types": [
+      "lumina",
+      "ferro"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_122_lumititan_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_122_lumititan_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_122_lumititan_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_123_pyrodrake",
+    "name_key": "eclimon.eclimon_123_pyrodrake.name",
+    "dex_number": 123,
+    "types": [
+      "pyro",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_123_pyrodrake_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_123_pyrodrake_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_123_pyrodrake_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_124_aquatitan",
+    "name_key": "eclimon.eclimon_124_aquatitan.name",
+    "dex_number": 124,
+    "types": [
+      "aqua",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_124_aquatitan_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_124_aquatitan_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_124_aquatitan_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_125_florafae",
+    "name_key": "eclimon.eclimon_125_florafae.name",
+    "dex_number": 125,
+    "types": [
+      "verdant",
+      "fae"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_125_florafae_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_125_florafae_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_125_florafae_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_126_shockzilla",
+    "name_key": "eclimon.eclimon_126_shockzilla.name",
+    "dex_number": 126,
+    "types": [
+      "volt",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_126_shockzilla_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_126_shockzilla_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_126_shockzilla_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_127_frostwyrm",
+    "name_key": "eclimon.eclimon_127_frostwyrm.name",
+    "dex_number": 127,
+    "types": [
+      "frost",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_127_frostwyrm_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_127_frostwyrm_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_127_frostwyrm_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_128_venomlord",
+    "name_key": "eclimon.eclimon_128_venomlord.name",
+    "dex_number": 128,
+    "types": [
+      "toxin",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_128_venomlord_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_128_venomlord_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_128_venomlord_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_129_terragolem",
+    "name_key": "eclimon.eclimon_129_terragolem.name",
+    "dex_number": 129,
+    "types": [
+      "terra",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_129_terragolem_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_129_terragolem_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_129_terragolem_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_130_zephyron",
+    "name_key": "eclimon.eclimon_130_zephyron.name",
+    "dex_number": 130,
+    "types": [
+      "aero",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_130_zephyron_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_130_zephyron_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_130_zephyron_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_131_luminaryx",
+    "name_key": "eclimon.eclimon_131_luminaryx.name",
+    "dex_number": 131,
+    "types": [
+      "lumina",
+      "mind"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_131_luminaryx_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_131_luminaryx_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_131_luminaryx_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_132_abysslord",
+    "name_key": "eclimon.eclimon_132_abysslord.name",
+    "dex_number": 132,
+    "types": [
+      "umbra",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_132_abysslord_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_132_abysslord_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_132_abysslord_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_133_sylvarion",
+    "name_key": "eclimon.eclimon_133_sylvarion.name",
+    "dex_number": 133,
+    "types": [
+      "verdant",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_133_sylvarion_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_133_sylvarion_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_133_sylvarion_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_134_pyrothar",
+    "name_key": "eclimon.eclimon_134_pyrothar.name",
+    "dex_number": 134,
+    "types": [
+      "pyro",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_134_pyrothar_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_134_pyrothar_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_134_pyrothar_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_135_aquoryx",
+    "name_key": "eclimon.eclimon_135_aquoryx.name",
+    "dex_number": 135,
+    "types": [
+      "aqua",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_135_aquoryx_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_135_aquoryx_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_135_aquoryx_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_136_voltaris",
+    "name_key": "eclimon.eclimon_136_voltaris.name",
+    "dex_number": 136,
+    "types": [
+      "volt",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_136_voltaris_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_136_voltaris_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_136_voltaris_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_137_cryonox",
+    "name_key": "eclimon.eclimon_137_cryonox.name",
+    "dex_number": 137,
+    "types": [
+      "frost",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_137_cryonox_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_137_cryonox_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_137_cryonox_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_138_terravex",
+    "name_key": "eclimon.eclimon_138_terravex.name",
+    "dex_number": 138,
+    "types": [
+      "terra",
+      "ferro"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_138_terravex_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_138_terravex_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_138_terravex_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_139_florazilla",
+    "name_key": "eclimon.eclimon_139_florazilla.name",
+    "dex_number": 139,
+    "types": [
+      "verdant",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "vine_whip"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_139_florazilla_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_139_florazilla_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_139_florazilla_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_140_shockaris",
+    "name_key": "eclimon.eclimon_140_shockaris.name",
+    "dex_number": 140,
+    "types": [
+      "volt",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_140_shockaris_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_140_shockaris_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_140_shockaris_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_141_frostaris",
+    "name_key": "eclimon.eclimon_141_frostaris.name",
+    "dex_number": 141,
+    "types": [
+      "frost",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_141_frostaris_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_141_frostaris_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_141_frostaris_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_142_magmorius",
+    "name_key": "eclimon.eclimon_142_magmorius.name",
+    "dex_number": 142,
+    "types": [
+      "pyro",
+      "terra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_142_magmorius_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_142_magmorius_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_142_magmorius_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_143_abyssarius",
+    "name_key": "eclimon.eclimon_143_abyssarius.name",
+    "dex_number": 143,
+    "types": [
+      "umbra",
+      "aqua"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_143_abyssarius_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_143_abyssarius_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_143_abyssarius_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_144_lumendrix",
+    "name_key": "eclimon.eclimon_144_lumendrix.name",
+    "dex_number": 144,
+    "types": [
+      "lumina",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_144_lumendrix_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_144_lumendrix_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_144_lumendrix_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_145_terradon_prime",
+    "name_key": "eclimon.eclimon_145_terradon_prime.name",
+    "dex_number": 145,
+    "types": [
+      "terra",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_145_terradon_prime_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_145_terradon_prime_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_145_terradon_prime_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_146_voltaris_prime",
+    "name_key": "eclimon.eclimon_146_voltaris_prime.name",
+    "dex_number": 146,
+    "types": [
+      "volt",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "static_pop"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_146_voltaris_prime_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_146_voltaris_prime_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_146_voltaris_prime_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_147_cryonox_prime",
+    "name_key": "eclimon.eclimon_147_cryonox_prime.name",
+    "dex_number": 147,
+    "types": [
+      "frost",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_147_cryonox_prime_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_147_cryonox_prime_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_147_cryonox_prime_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_148_pyrothar_prime",
+    "name_key": "eclimon.eclimon_148_pyrothar_prime.name",
+    "dex_number": 148,
+    "types": [
+      "pyro",
+      "beast"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "ember"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_148_pyrothar_prime_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_148_pyrothar_prime_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_148_pyrothar_prime_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_149_aquoryx_prime",
+    "name_key": "eclimon.eclimon_149_aquoryx_prime.name",
+    "dex_number": 149,
+    "types": [
+      "aqua",
+      "draco"
+    ],
+    "base_stats": {
+      "hp": 88,
+      "atk": 88,
+      "def": 88,
+      "spa": 88,
+      "spd": 88,
+      "spe": 88
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 6,
+        "move_id": "water_splash"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_149_aquoryx_prime_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_149_aquoryx_prime_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_149_aquoryx_prime_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_150_eclipseraph",
+    "name_key": "eclimon.eclimon_150_eclipseraph.name",
+    "dex_number": 150,
+    "types": [
+      "lumina",
+      "umbra"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_150_eclipseraph_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_150_eclipseraph_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_150_eclipseraph_icon.png"
+    }
+  },
+  {
+    "eclimon_id": "eclimon_151_umbraeon",
+    "name_key": "eclimon.eclimon_151_umbraeon.name",
+    "dex_number": 151,
+    "types": [
+      "umbra",
+      "lumina"
+    ],
+    "base_stats": {
+      "hp": 100,
+      "atk": 100,
+      "def": 100,
+      "spa": 100,
+      "spd": 100,
+      "spe": 100
+    },
+    "catch_rate": 45,
+    "exp_yield": 236,
+    "abilities": [],
+    "learnset_level": [
+      {
+        "level": 1,
+        "move_id": "tackle"
+      },
+      {
+        "level": 10,
+        "move_id": "quick_jab"
+      }
+    ],
+    "evolutions": [],
+    "sprite_refs": {
+      "front": "res://assets/art/sprites/eclimons/eclimon_151_umbraeon_front.png",
+      "back": "res://assets/art/sprites/eclimons/eclimon_151_umbraeon_back.png",
+      "icon": "res://assets/art/sprites/eclimons/icons/eclimon_151_umbraeon_icon.png"
+    }
+  }
+]
